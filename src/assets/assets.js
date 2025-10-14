@@ -10,6 +10,13 @@ import menu_5 from './menu_5.png'
 import menu_6 from './menu_6.png'
 import menu_7 from './menu_7.png'
 import menu_8 from './menu_8.png'
+import menu_9 from './Chaha.jpg'
+import menu_10 from './boost.png' 
+import menu_11 from './cofee.png'
+import menu_12 from './maggie.png' 
+import menu_13 from './coldrinks.png'
+import menu_14 from './ice-cream.png'
+import menu_15 from './breakfast.png'
 
 import food_1 from './food_1.png'
 import food_2 from './food_2.png'
@@ -43,6 +50,7 @@ import food_29 from './food_29.png'
 import food_30 from './food_30.png'
 import food_31 from './food_31.png'
 import food_32 from './food_32.png'
+import food_33 from './Chaha.jpg'
 
 import add_icon_white from './add_icon_white.png'
 import add_icon_green from './add_icon_green.png'
@@ -84,276 +92,218 @@ export const assets = {
 
 export const menu_list = [
     {
-        menu_name: "Salad",
-        menu_image: menu_1
+        menu_name: "Tea",
+        menu_image: menu_9
     },
     {
-        menu_name: "Rolls",
-        menu_image: menu_2
+        menu_name: "Cofee",
+        menu_image: menu_11
     },
     {
-        menu_name: "Deserts",
-        menu_image: menu_3
+        menu_name: "Boost",
+        menu_image: menu_10
     },
     {
-        menu_name: "Sandwich",
-        menu_image: menu_4
+        menu_name: "Maggie",
+        menu_image: menu_12
     },
     {
-        menu_name: "Cake",
-        menu_image: menu_5
+        menu_name: "Coldrinks",
+        menu_image: menu_13
     },
     {
-        menu_name: "Pure Veg",
-        menu_image: menu_6
+        menu_name: "Ice Cream",
+        menu_image: menu_14
     },
     {
-        menu_name: "Pasta",
-        menu_image: menu_7
+        menu_name: "Breakfast",
+        menu_image: menu_15
     },
-    {
-        menu_name: "Noodles",
-        menu_image: menu_8
-    }]
+]
 
 export const food_list = [
+    // 🫖 Tea
     {
-        _id: "1",
-        name: "Greek salad",
+        _id: "34",
+        name: "Tea",
+        image: food_33,
+        price: 12,
+        description: "Aromatic Indian masala tea brewed with spices for a refreshing taste.",
+        category: "Tea"
+    },
+    {
+        _id: "35",
+        name: "Jumbo Tea",
+        image: food_33,
+        price: 20,
+        description: "Healthy and soothing green tea rich in antioxidants.",
+        category: "Tea"
+    },
+    {
+        _id: "36",
+        name: "Black Tea",
+        image: food_33,
+        price: 20,
+        description: "Tangy lemon-flavored tea perfect for detox and relaxation.",
+        category: "Tea"
+    },
+
+    // ☕ Coffee
+    {
+        _id: "37",
+        name: "Black Coffee",
+        // image: food_1,
+        image:menu_11,
+        price: 20,
+        description: "Strong black coffee with a bold and rich aroma.",
+        category: "Cofee"
+    },
+    {
+        _id: "38",
+        name: "Cold Coffee",
+        image:menu_11,
+        price: 30,
+        description: "Iced cold coffee blended with milk and chocolate syrup.",
+        category: "Cofee"
+    },
+    {
+        _id: "39",
+        name: "Cappuccino",
+        image:menu_11,
+        price: 35,
+        description: "Creamy cappuccino topped with foamed milk and cocoa dust.",
+        category: "Cofee"
+    },
+
+    // 🥛 Boost
+    {
+        _id: "40",
+        name: "Hot Boost",
         image: food_1,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Salad"
+        price: 25,
+        description: "Classic hot Boost drink that gives you energy instantly.",
+        category: "Boost"
     },
     {
-        _id: "2",
-        name: "Veg salad",
-        image: food_2,
-        price: 18,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Salad"
-    }, {
-        _id: "3",
-        name: "Clover Salad",
-        image: food_3,
-        price: 16,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Salad"
-    }, {
-        _id: "4",
-        name: "Chicken Salad",
-        image: food_4,
-        price: 24,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Salad"
-    }, {
-        _id: "5",
-        name: "Lasagna Rolls",
-        image: food_5,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Rolls"
-    }, {
-        _id: "6",
-        name: "Peri Peri Rolls",
-        image: food_6,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Rolls"
-    }, {
-        _id: "7",
-        name: "Chicken Rolls",
-        image: food_7,
+        _id: "41",
+        name: "Cold Boost Shake",
+        image: food_1,
+        price: 30,
+        description: "Chilled chocolate Boost shake, rich and creamy.",
+        category: "Boost"
+    },
+    {
+        _id: "42",
+        name: "Boost with Milk",
+        image: food_1,
+        price: 35,
+        description: "Energy-packed Boost mixed with fresh milk.",
+        category: "Boost"
+    },
+
+    // 🍜 Maggie
+    {
+        _id: "43",
+        name: "Plain Maggi",
+        image: food_1,
+        price: 30,
+        description: "Classic Maggi noodles cooked to perfection.",
+        category: "Maggie"
+    },
+    {
+        _id: "44",
+        name: "Masala Maggi",
+        image: food_1,
+        price: 40,
+        description: "Spicy and flavorful masala Maggi loved by everyone.",
+        category: "Maggie"
+    },
+    {
+        _id: "45",
+        name: "Cheese Maggi",
+        image: food_1,
+        price: 50,
+        description: "Delicious Maggi topped with melted cheese.",
+        category: "Maggie"
+    },
+
+    // 🥤 Coldrinks
+    {
+        _id: "46",
+        name: "Coca-Cola",
+        image: food_1,
         price: 20,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Rolls"
-    }, {
-        _id: "8",
-        name: "Veg Rolls",
-        image: food_8,
-        price: 15,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Rolls"
-    }, {
-        _id: "9",
-        name: "Ripple Ice Cream",
-        image: food_9,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Deserts"
-    }, {
-        _id: "10",
-        name: "Fruit Ice Cream",
-        image: food_10,
-        price: 22,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Deserts"
-    }, {
-        _id: "11",
-        name: "Jar Ice Cream",
-        image: food_11,
-        price: 10,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Deserts"
-    }, {
-        _id: "12",
+        description: "Chilled Coca-Cola for instant refreshment.",
+        category: "Coldrinks"
+    },
+    {
+        _id: "47",
+        name: "Pepsi",
+        image: food_1,
+        price: 20,
+        description: "Classic Pepsi with a bold and fizzy flavor.",
+        category: "Coldrinks"
+    },
+    {
+        _id: "48",
+        name: "Sprite",
+        image: food_1,
+        price: 20,
+        description: "Refreshing lemon-lime flavored cold drink.",
+        category: "Coldrinks"
+    },
+
+    // 🍦 Ice Cream
+    {
+        _id: "49",
         name: "Vanilla Ice Cream",
-        image: food_12,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Deserts"
+        image: food_1,
+        price: 40,
+        description: "Classic vanilla ice cream with rich creamy texture.",
+        category: "Ice Cream"
     },
     {
-        _id: "13",
-        name: "Chicken Sandwich",
-        image: food_13,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Sandwich"
+        _id: "50",
+        name: "Chocolate Ice Cream",
+        image: food_1,
+        price: 45,
+        description: "Smooth chocolate ice cream for a sweet indulgence.",
+        category: "Ice Cream"
     },
     {
-        _id: "14",
-        name: "Vegan Sandwich",
-        image: food_14,
-        price: 18,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Sandwich"
-    }, {
-        _id: "15",
-        name: "Grilled Sandwich",
-        image: food_15,
-        price: 16,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Sandwich"
-    }, {
-        _id: "16",
-        name: "Bread Sandwich",
-        image: food_16,
-        price: 24,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Sandwich"
-    }, {
-        _id: "17",
-        name: "Cup Cake",
-        image: food_17,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Cake"
-    }, {
-        _id: "18",
-        name: "Vegan Cake",
-        image: food_18,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Cake"
-    }, {
-        _id: "19",
-        name: "Butterscotch Cake",
-        image: food_19,
-        price: 20,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Cake"
-    }, {
-        _id: "20",
-        name: "Sliced Cake",
-        image: food_20,
-        price: 15,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Cake"
-    }, {
-        _id: "21",
-        name: "Garlic Mushroom ",
-        image: food_21,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pure Veg"
-    }, {
-        _id: "22",
-        name: "Fried Cauliflower",
-        image: food_22,
-        price: 22,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pure Veg"
-    }, {
-        _id: "23",
-        name: "Mix Veg Pulao",
-        image: food_23,
-        price: 10,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pure Veg"
-    }, {
-        _id: "24",
-        name: "Rice Zucchini",
-        image: food_24,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pure Veg"
+        _id: "51",
+        name: "Strawberry Ice Cream",
+        image: food_1,
+        price: 45,
+        description: "Delicious strawberry ice cream made from real fruit pulp.",
+        category: "Ice Cream"
+    },
+
+    // 🍳 Breakfast
+    {
+        _id: "52",
+        name: "Poha",
+        image: food_1,
+        price: 25,
+        description: "Light and fluffy poha garnished with lemon and coriander.",
+        category: "Breakfast"
     },
     {
-        _id: "25",
-        name: "Cheese Pasta",
-        image: food_25,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pasta"
+        _id: "53",
+        name: "Upma",
+        image: food_1,
+        price: 30,
+        description: "South Indian style upma made from semolina and veggies.",
+        category: "Breakfast"
     },
     {
-        _id: "26",
-        name: "Udyojak Pasta",
-        image: food_26,
-        price: 18,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pasta"
-    }, {
-        _id: "27",
-        name: "Creamy Pasta",
-        image: food_27,
-        price: 16,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pasta"
-    }, {
-        _id: "28",
-        name: "Chicken Pasta",
-        image: food_28,
-        price: 24,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pasta"
-    }, {
-        _id: "29",
-        name: "Buttter Noodles",
-        image: food_29,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Noodles"
-    }, {
-        _id: "30",
-        name: "Veg Noodles",
-        image: food_30,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Noodles"
-    }, {
-        _id: "31",
-        name: "Somen Noodles",
-        image: food_31,
-        price: 20,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Noodles"
-    }, 
-    {
-        _id: "32",
-        name: "Cooked Noodles",
-        image: food_32,
-        price: 15,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Noodles"
-    },
-    {
-        _id: "33",
-        name: "Rushikesh ",
-        image: food_32,
-        price: 15,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Noodles"
+        _id: "54",
+        name: "Sandwich",
+        image: food_1,
+        price: 40,
+        description: "Crispy grilled sandwich filled with veggies and cheese.",
+        category: "Breakfast"
     }
+
+
 ]
