@@ -2,8 +2,9 @@ import React, { useContext } from "react";
 import "./Cart.css";
 import { StoreContext } from "../../context/StoreContext";
 import { useNavigate } from "react-router";
+import { assets } from "../../assets/assets";
 const Cart = () => {
-  const { cartItems, food_list, removeFromCart,getTotalCartAmount } = useContext(StoreContext);
+  const { cartItems, food_list, removeFromCart,getTotalCartAmount,emptyCart,addToCart } = useContext(StoreContext);
   console.log(cartItems, food_list);
   const navigate=useNavigate();
   return (
@@ -27,10 +28,23 @@ const Cart = () => {
                   <img src={item.image} alt="item"/>
                   <p>{item.name}</p>
                   <p>₹{item.price}</p>
-                  <p>{cartItems[item._id]}</p>
+                  <p>
+                    <img
+                      src={assets.remove_icon_red}
+                      alt="remove"
+                      onClick={() => removeFromCart(item._id)}
+                      style={{ cursor: "pointer", width: "24px", marginRight: "8px" }}
+                    />
+                    {cartItems[item._id]}
+                    <img
+                      src={assets.add_icon_green}
+                      alt="add"
+                      onClick={() => addToCart(item._id)}
+                      style={{ cursor: "pointer", width: "24px", marginLeft: "8px" }}
+                    />
+                  </p>
                   <p>₹{item.price * cartItems[item._id]}</p>
                   <p className="cross" onClick={() => removeFromCart(item._id)}>
-                    {" "}
                     x
                   </p>
                 </div>
@@ -39,6 +53,11 @@ const Cart = () => {
             );
           }
         })}
+        {getTotalCartAmount() > 0 && (
+          <div className="clear-all">
+            <button onClick={() => emptyCart()}>Clear All</button>
+          </div>
+        )}
       </div>
       <div className="cart-bottom">
         <div className="cart-total">

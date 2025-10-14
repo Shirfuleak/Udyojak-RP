@@ -116,3 +116,18 @@ hr{
     background-color: #e2e2e2;
     border: none;
 }
+
+.clear-all{
+    display: flex;
+    justify-content: end;
+}
+
+.clear-all button{
+    border: none;
+    color: white;
+    background-color: red;
+    width: max(10vw,100px);
+    padding: 8px 0px;
+    border-radius: 4px;
+    cursor: pointer;
+}

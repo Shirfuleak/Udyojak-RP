@@ -18,6 +18,10 @@ const StoreContextProvider=(props)=>{
        setCartItems((prev)=>({...prev,[itemId]:prev[itemId]-1}))
     }
 
+    const emptyCart = ()=>{
+       setCartItems({});
+    }
+
     // useEffect(()=>{
     //     console.log(cartItems)
     // },[cartItems])
@@ -36,7 +40,7 @@ const StoreContextProvider=(props)=>{
 
 
     const contextValue={
-        food_list,cartItems,setCartItems,addToCart,removeFromCart,getTotalCartAmount
+        food_list,cartItems,setCartItems,addToCart,removeFromCart,getTotalCartAmount,emptyCart
     }
     return (
         <StoreContext.Provider value={contextValue}>
