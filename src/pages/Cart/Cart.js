@@ -28,7 +28,7 @@ const Cart = () => {
                   <img src={item.image} alt="item"/>
                   <p>{item.name}</p>
                   <p>₹{item.price}</p>
-                  <p>
+                  {/* <p>
                     <img
                       src={assets.remove_icon_red}
                       alt="remove"
@@ -42,7 +42,8 @@ const Cart = () => {
                       onClick={() => addToCart(item._id)}
                       style={{ cursor: "pointer", width: "24px", marginLeft: "8px" }}
                     />
-                  </p>
+                  </p> */}
+                    <p>{cartItems[item._id]}</p>
                   <p>₹{item.price * cartItems[item._id]}</p>
                   <p className="cross" onClick={() => removeFromCart(item._id)}>
                     x
