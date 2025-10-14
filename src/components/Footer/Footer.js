@@ -9,10 +9,7 @@ const Footer = () => {
           {/* <img src={assets.logo}/> */}
           <p>
             {" "}
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi
-            non quis exercitationem culpa nesciunt nihil aut nostrum explicabo
-            reprehenderit optio amet ab temporibus asperiores quasi cupiditate.
-            Voluptatum ducimus voluptates volupt
+          नव्या कल्पनांसाठी, नवा जोश! उद्योजक चहा रोज!
           </p>
           <div className="footer-social-icons">
             <a
