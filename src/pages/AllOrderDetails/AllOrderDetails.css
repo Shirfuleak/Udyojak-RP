@@ -1,0 +1,134 @@
+.all-orders-page {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+}
+
+.all-orders-page h2 {
+  text-align: center;
+  margin-bottom: 32px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.order-card {
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.04);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.order-card p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.order-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+
+.order-card th,
+.order-card td {
+  border: 1px solid #eee;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.order-card th {
+  background: #e7f7e7;
+  font-weight: 600;
+}
+
+.order-card .grand-total-label {
+  text-align: right;
+  background: #f7f7f7;
+}
+
+.order-card .grand-total-value {
+  background: #f7f7f7;
+  font-size: 1.1rem;
+  color: #1a8917;
+}
+
+.order-summary {
+  background: #e7f7e7;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.order-summary p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.print-btn {
+  padding: 8px 24px;
+  background: #1a8917;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.print-btn:hover {
+  background: #166c13;
+}
+
+.items-sold-today {
+  background: #fffbe7;
+  border: 1px solid #ffe58f;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 24px 0;
+  box-shadow: 0 1px 6px rgba(255, 229, 143, 0.08);
+}
+
+.items-sold-today b {
+  font-size: 1.1rem;
+  color: #b8860b;
+}
+
+.items-sold-today ul {
+  margin: 10px 0 0 0;
+  padding-left: 18px;
+}
+
+.items-sold-today li {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+/* Print only the orders */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .all-orders-page, .all-orders-page * {
+    visibility: visible;
+  }
+  .all-orders-page {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    background: #fff;
+    box-shadow: none;
+  }
+  .print-btn {
+    display: none;
+  }
+}

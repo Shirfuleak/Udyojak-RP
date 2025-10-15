@@ -1,0 +1,79 @@
+.receipt-page {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+}
+
+.receipt-title {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.receipt-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.receipt-table th,
+.receipt-table td {
+  border: 1px solid #eee;
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.receipt-table th {
+  background: #f7f7f7;
+  font-weight: 600;
+}
+
+.grand-total-label {
+  text-align: right;
+  background: #f7f7f7;
+}
+
+.grand-total-value {
+  background: #f7f7f7;
+  font-size: 1.1rem;
+  color: #1a8917;
+}
+
+.print-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 32px;
+  background: #1a8917;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.print-btn:hover {
+  background: #166c13;
+}
+
+/* Print only the receipt-container */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .receipt-container, .receipt-container * {
+    visibility: visible;
+  }
+  .receipt-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    background: #fff;
+    box-shadow: none;
+  }
+}

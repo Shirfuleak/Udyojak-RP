@@ -131,3 +131,31 @@ hr{
     border-radius: 4px;
     cursor: pointer;
 }
+
+.print-receipt{
+    display: flex;
+    justify-content: start;
+}
+
+ .print-receipt button{
+    border: none;
+    color: white;
+    background-color: red;
+    width: max(10vw,100px);
+    padding: 8px 0px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.print-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 32px;
+  background: #1a8917;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}

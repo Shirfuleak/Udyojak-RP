@@ -53,7 +53,7 @@ const Cart = () => {
               </>
             );
           }
-        })}
+        })} 
         {getTotalCartAmount() > 0 && (
           <div className="clear-all">
             <button onClick={() => emptyCart()}>Clear All</button>
@@ -80,7 +80,11 @@ const Cart = () => {
             <b>Total</b>
             <b>₹{getTotalCartAmount()===0?0:getTotalCartAmount()+0}</b>
           </div>
-          <button onClick={()=>navigate('/order')}>Proceed To Checkout</button>
+              {getTotalCartAmount() > 0 && (
+          <button  className='print-btn' onClick={() => navigate('/receipt')}>Print Receipt</button>
+
+        )}
+          {/* <button onClick={()=>navigate('/order')}>Proceed To Checkout</button> */}
           </div>
         </div>
         <div className="cart-promocode">
@@ -93,6 +97,7 @@ const Cart = () => {
             </div>
         </div>
       </div>
+  
     </div>
   );
 };
