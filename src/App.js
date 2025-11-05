@@ -6,6 +6,8 @@ import Cart from './pages/Cart/Cart'
 import PlaceOrder from './pages/PlaceOrder/PlaceOrder'
 import Footer from './components/Footer/Footer'
 import LoginPopup from './components/LoginPopup/LoginPopup'
+import Receipt from './pages/Receipt/Receipt'
+import AllOrderDetails from './pages/AllOrderDetails/AllOrderDetails'
 
 const App = () => {
   const [showLogin,setShowLogin]=useState(false)
@@ -20,6 +22,8 @@ const App = () => {
         <Route path='/' element={<Home/>}/>
         <Route path='/cart' element={<Cart/>}/>
         <Route path='/order' element={<PlaceOrder/>}/>
+        <Route path="/receipt" element={<Receipt />} />
+<Route path="/all-orders" element={<AllOrderDetails />} />
       </Routes>
     </div>
     <Footer/>
