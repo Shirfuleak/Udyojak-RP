@@ -54,7 +54,7 @@ const Receipt = () => {
         <table className="receipt-table">
           <thead>
             <tr>
-              <th>Item</th>
+              <th>product</th>
               <th>Qty</th>
               <th>Price</th>
               <th>Total</th>
